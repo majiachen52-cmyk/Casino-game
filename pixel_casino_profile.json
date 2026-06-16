@@ -1,0 +1,40 @@
+{
+  "chips": 0,
+  "starting_chips": 5000,
+  "unlocked": {
+    "first_game": "2026-06-16",
+    "first_win": "2026-06-16",
+    "holdem_allin": "2026-06-16",
+    "streak3": "2026-06-16"
+  },
+  "stats": {
+    "rounds": 17,
+    "wins": 7,
+    "losses": 8,
+    "ties": 2,
+    "current_streak": 0,
+    "best_streak": 3,
+    "biggest_win": 100,
+    "biggest_balance": 5300,
+    "xp": 870,
+    "visited_games": [
+      "holdem",
+      "blackjack",
+      "dice"
+    ],
+    "game_rounds": {
+      "holdem": 10,
+      "baccarat": 0,
+      "blackjack": 7,
+      "zjh": 0,
+      "dice": 0
+    },
+    "game_wins": {
+      "holdem": 3,
+      "baccarat": 0,
+      "blackjack": 4,
+      "zjh": 0,
+      "dice": 0
+    }
+  }
+}
